@@ -1,17 +1,11 @@
-<title>Koala WiFi Throttle</title>
-
-<!--
-<meta http-equiv=refresh content=5>
- -->
-
-<table align=right>
+<table border=0 align=right>
  <tr> <td> March 5, 2021
       <br> Greg Ciurpita
 </table>
 
 <h3>Koala WiFi Throttle</h3>
 
-<table> <tr><td></table>
+
 
 Koala is a JMRI compatible WiFi throttle 
 that implements more realistic control and behavior of a steam locomotive.
